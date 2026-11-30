@@ -4,10 +4,9 @@
   "ranking": [
     "argent",
     "couteau-japonais",
-    "couteau-office-japonais",
+    "planche-a-decouper",
     "chateaux-de-bourgogne",
     "dawn-of-pangaea",
-    "planche-a-decouper",
     "pull",
     "lost-cities-duel",
     "sea-salt-paper",
@@ -38,20 +37,15 @@
           "id": "couteau-japonais",
           "name": "Couteau Japonais",
           "price": 119,
-          "link": "https://www.meesterslijpers.nl/en/hatsukokoro-kuronami-aogami-2-santoku-16-5-cm"
-        },
-        {
-          "id": "couteau-office-japonais",
-          "name": "Couteau d’office Japonais",
-          "price": 17,
-          "link": "https://couteauxduchef.com/products/couteau-legumes-kai-lame-9cm-etui-protecteur-cerisier-p6405?_pos=1&_sid=4b803ed68&_ss=r&_fid=df1aa3a3e"
+          "link": "https://www.meesterslijpers.nl/en/hatsukokoro-kuronami-aogami-2-santoku-16-5-cm",
+          "note": "Un santoku de 16,5 cm forgé à Tosa, au Japon, en acier au carbone Aogami #2 (62-63 HRC), réputé pour son tranchant exceptionnel. La finition kurouchi sombre est volontairement rustique, avec un manche japonais en bois de bubinga. Léger (146 g) et à double biseau, c’est LE couteau de cuisine polyvalent, et il vieillit en prenant une patine unique avec l’usage."
         },
         {
           "id": "planche-a-decouper",
           "name": "Planche à découper",
           "price": 65,
           "link": "https://www.zwilling.com/fr/zwilling-accessoires-60-cm-x-40-cm-planche-a-decouper-nature-35118-100-0/35118-100-0.html?cgid=cutlery_cutting-boards",
-          "note": "Une planche à découper en bois de hêtre, chêne ou noyer. Épaisseur 3 à 4 cm. Si possible 60x40 ou dans ces eaux-là. Je mets un exemple mais une planche avec ces caractéristiques est très bien."
+          "note": "Une grande et belle planche en hêtre massif huilé, de 60 x 40 cm pour 3 à 4 cm d’épaisseur, de chez Zwilling. Assez large pour préparer un repas entier sans jamais manquer de place, assez dure pour durer des années, et elle ménage le fil des couteaux. Une planche en hêtre, chêne ou noyer avec ces caractéristiques me convient très bien, l’exemple du lien n’est qu’une idée."
         }
       ]
     },
@@ -121,13 +115,15 @@
           "id": "histoire-mythologie-nordique",
           "name": "L’ incroyable histoire de la mythologie nordique",
           "price": 25,
-          "link": "https://www.fnac.com/a20666816/Catherine-Mory-L-Incroyable-Histoire-de-la-mythologie-viking"
+          "link": "https://www.fnac.com/a20666816/Catherine-Mory-L-Incroyable-Histoire-de-la-mythologie-viking",
+          "note": "Une BD de plus de 300 pages (Catherine Mory et Philippe Bercovici, Les Arènes BD) qui raconte Odin, Thor, Loki, les Walkyries, Freya et Sigurd, jusqu’au Ragnarök, la fin du monde. Elle remet aussi les Vikings dans leur vrai contexte, loin des clichés. Instructif et drôle, on la lit comme un roman."
         },
         {
           "id": "histoire-cuisine",
           "name": "L’ incroyable histoire de la cuisine",
           "price": 26,
-          "link": "https://www.fnac.com/a16092523/Benoist-Simmat-L-Incroyable-histoire-de-la-cuisine-De-la-prehistoire-a-nos-jours-500-000-ans-d-aventure"
+          "link": "https://www.fnac.com/a16092523/Benoist-Simmat-L-Incroyable-histoire-de-la-cuisine-De-la-prehistoire-a-nos-jours-500-000-ans-d-aventure",
+          "note": "Une BD (Benoist Simmat et Stéphane Douay, Les Arènes BD) qui raconte 500 000 ans de cuisine, de la découverte du feu aux plats industriels. On y croise les soupes de Mésopotamie, la bière, le pain, les épices rapportées par les grandes explorations, et la nourriture comme outil de pouvoir. Elle se termine par 22 recettes tirées de l’histoire."
         }
       ]
     }
