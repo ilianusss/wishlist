@@ -3,28 +3,18 @@
   "intro": "C’est trié par ordre de préférence, mais n’importe quoi me fait super plaisir (si quelque chose ne me plaisait pas, ce ne serait juste PAS sur la liste) donc faites le choix vous-même.\nEn plus il y a pour tout budget (pour chaque catégorie)",
   "ranking": [
     "argent",
-    "poele-acier",
     "couteau-japonais",
     "couteau-office-japonais",
     "chateaux-de-bourgogne",
     "dawn-of-pangaea",
     "planche-a-decouper",
-    "pantalon-marron",
-    "rice-cooker",
     "pull",
-    "pierre-a-pizza",
-    "jaipur",
     "lost-cities-duel",
-    "carnuta",
     "sea-salt-paper",
     "histoire-mythologie-nordique",
     "histoire-cuisine",
-    "pelle-a-pizza",
-    "culs-de-poule",
-    "dobble",
     "chaussettes-blanches",
-    "t-shirt",
-    "fliptoons"
+    "t-shirt"
   ],
   "categories": [
     {
@@ -45,13 +35,6 @@
       "name": "Cuisine",
       "items": [
         {
-          "id": "poele-acier",
-          "name": "Poele en acier",
-          "price": 73,
-          "link": "https://www.debuyer.com/fr/poele-en-acier-mineral-b-4335.html",
-          "note": "Poele en acier 28 cm DE BUYER"
-        },
-        {
           "id": "couteau-japonais",
           "name": "Couteau Japonais",
           "price": 119,
@@ -69,33 +52,6 @@
           "price": 65,
           "link": "https://www.zwilling.com/fr/zwilling-accessoires-60-cm-x-40-cm-planche-a-decouper-nature-35118-100-0/35118-100-0.html?cgid=cutlery_cutting-boards",
           "note": "Une planche à découper en bois de hêtre, chêne ou noyer. Épaisseur 3 à 4 cm. Si possible 60x40 ou dans ces eaux-là. Je mets un exemple mais une planche avec ces caractéristiques est très bien."
-        },
-        {
-          "id": "rice-cooker",
-          "name": "Rice cooker",
-          "price": 50,
-          "link": "https://www.amazon.fr/dp/B00V8ZQKGO?m=A1X6FK5RDHNB96&tag=idealocom-21"
-        },
-        {
-          "id": "pierre-a-pizza",
-          "name": "Pierre réfractaire à Pizza",
-          "price": 28,
-          "link": "https://www.amazon.fr/-/en/Pizza-Divertimento-pizza-stone-grill/dp/B08FDVZPFB",
-          "note": "Pierre en cordiérite, rectangulaire, 15mm épaisseur minimum. On en trouve partout c’est un bout de caillou donc pas la peine d’une marque en particulier mais je mets un exemple."
-        },
-        {
-          "id": "pelle-a-pizza",
-          "name": "Pelle à pizza",
-          "price": 25,
-          "link": "https://www.amazon.fr/-/en/Pizza-Divertimento-pizza-stone-grill/dp/B08FDWRDZ8",
-          "note": "Comme la pierre, c’est juste une pelle, je ne veux pas celle là précisément"
-        },
-        {
-          "id": "culs-de-poule",
-          "name": "Culs de poule / bol",
-          "price": 5,
-          "link": "https://www.ikea.com/fr/fr/p/blanda-blank-saladier-acier-inoxydable-20057255/",
-          "note": "On en a jamais trop. Entre 12 et 28cm tout me va."
         }
       ]
     },
@@ -118,13 +74,6 @@
           "note": "Sur le supercontinent préhistorique, les joueurs sont des esprits de la Terre qui font pousser des forêts, accomplissent des rituels et éveillent les premières créatures. Le plateau modulaire et la météo changent à chaque partie, et le premier à atteindre le sommet de la montagne sacrée gagne. 1 à 4 joueurs, avec un mode solo et coopératif."
         },
         {
-          "id": "jaipur",
-          "name": "Jaipur",
-          "price": 18.5,
-          "link": "https://www.play-in.com/fr/produit/256678/jaipur",
-          "note": "Jeu de cartes à deux : chacun est un marchand de Jaipur qui échange et revend épices, tissus, pierres précieuses et chameaux pour devenir le marchand attitré du Maharaja. Rapide (environ 30 min), tendu et très malin."
-        },
-        {
           "id": "lost-cities-duel",
           "name": "Lost cities",
           "price": 15.5,
@@ -132,32 +81,11 @@
           "note": "Jeu de cartes à deux de Reiner Knizia : chacun lance des expéditions vers des cités perdues en posant ses cartes dans l’ordre croissant. Partir en expédition coûte des points, tout l’enjeu est de savoir quand se lancer et quoi défausser sans aider l’adversaire."
         },
         {
-          "id": "carnuta",
-          "name": "Carnuta",
-          "price": 18.5,
-          "link": "https://www.play-in.com/fr/produit/626758/carnuta",
-          "note": "Jeu familial de 2 à 4 joueurs (environ 25 min) : des druides préparent la meilleure potion pour la grande cérémonie. À chaque tour on choisit deux actions (piocher, poser une carte, prendre ou retourner des runes soleil et lune) pour assembler les ingrédients qui rapportent le plus de points."
-        },
-        {
           "id": "sea-salt-paper",
           "name": "Sea, salt and paper",
           "price": 11.9,
           "link": "https://www.play-in.com/fr/produit/442627/sea-salt-paper",
           "note": "Petit jeu de cartes de 2 à 4 joueurs illustré en origami, sur le thème de la mer. On collectionne des cartes, on pose des paires pour déclencher des effets, et dès qu’on atteint 7 points on peut arrêter la manche ou parier qu’on fera mieux que les autres."
-        },
-        {
-          "id": "dobble",
-          "name": "Dobble",
-          "price": 10.9,
-          "link": "https://www.play-in.com/fr/produit/245210/dobble-format-blister",
-          "note": "Le classique d’observation et de rapidité : entre deux cartes il y a toujours exactement un symbole en commun, et il faut être le premier à le repérer et à le nommer. Plusieurs mini-jeux, des parties de quelques minutes, dès 2 joueurs."
-        },
-        {
-          "id": "fliptoons",
-          "name": "Fliptoons",
-          "price": 18.5,
-          "link": "https://www.play-in.com/fr/produit/662710/fliptoons",
-          "note": "Deckbuilding rapide (environ 20 min, 1 à 4 joueurs) : en agent artistique, on recrute des personnages de dessin animé. À chaque manche on retourne ses cartes en grille de 3 par 2, leur placement rapporte de la renommée, et le premier à 30 points déclenche la fin."
         }
       ]
     },
@@ -165,13 +93,6 @@
       "name": "Vêtements",
       "note": "C’est plus simple de donner de l’argent et je vous enverrai ce que j’ai pris, sinon demandez à Juliette",
       "items": [
-        {
-          "id": "pantalon-marron",
-          "name": "Pantalon marron foncé",
-          "price": 50,
-          "note": "Pantalon large ou barrel marron foncé de chez Uniqlo",
-          "link": "https://www.uniqlo.com/fr/fr/"
-        },
         {
           "id": "pull",
           "name": "Pull",
